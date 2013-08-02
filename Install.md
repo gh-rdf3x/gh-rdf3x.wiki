@@ -14,4 +14,4 @@ Observations:
 
 1. Clone this repository in any directory.
 
-    git clone (git@github.com:gh-rdf3x/gh-rdf3x.git)
+    git clone [](git@github.com:gh-rdf3x/gh-rdf3x.git)
