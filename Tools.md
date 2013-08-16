@@ -4,7 +4,7 @@
 
 For example, you want to dump the database `dataDB` to monetdb schema. So, execute:
 
-`buildmonetdb dataDB **triples** **strings**`
+`buildmonetdb dataDB triples strings`
 
 **Note:** *triples* and *strings* was generated with the `rdf3xdump` tool. The explanation of its use later.
 
@@ -14,7 +14,7 @@ For example, you want to dump the database `dataDB` to monetdb schema. So, execu
 
 For example, you want to dump the database `dataDB` to postgres schema. So, execute:
 
-`buildpostgresql dataDB **triples** **strings** *schema_name*`
+`buildpostgresql dataDB triples strings schema_name`
 
 Where *schema_name* is the name for a schema in postgres what you want.
 
