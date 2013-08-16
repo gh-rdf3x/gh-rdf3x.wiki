@@ -8,6 +8,15 @@ Changes over original version ( *rdf3x* ):
   - fixed bugs in **lang**, **langMatches**, **bound** and aritmetics relationals operators.
   - *translatesparql* now translate more complex queries from SPARQL to SQL for postgresql and monetdb.
 
+
+HOW TO:
+
+1. [Install](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Install)
+
+2. [Use](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Using)
+
++. [Tools: buildmonetdb, buildpostgresql and translatesparql](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Tools)
+
 RDF-3X was created by: Thomas Neumann. Web site: http://www.mpi-inf.mpg.de/~neumann/rdf3x (c) 2008
 
 RDF-3X was modified by: Hancel Gonzalez and Giuseppe De Simone (Advisor: Maria Esther Vidal). http://github.com/gh-rdf3x/gh-rdf3x (c) 2013
