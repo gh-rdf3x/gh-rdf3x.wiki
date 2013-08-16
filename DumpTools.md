@@ -22,6 +22,8 @@ Where *schema_name* is the name for a schema in postgres what you want.
 
 ### *rdf3xdump*
 
-With **rdf3xdump** you can dump the database in two raws files. For example, you want to dump the database `dataBD` in the files: `triples` and `strings`. So, you must to execute:
+With **rdf3xdump** you can dump the database in two raws files. 
 
-`rdf3xdump dataDB --raw > facts 2> strings`
+For example, you want to dump the database `dataBD` in the files: `triples` and `strings`. So, you must to execute:
+
+`rdf3xdump dataDB --raw > triples 2> strings`
