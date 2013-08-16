@@ -15,7 +15,7 @@ HOW TO:
 
 2. [Use](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Using)
 
-3. [**Tools:** buildmonetdb, buildpostgresql and translatesparql](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Tools)
+3. [**Tools:**](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Tools) *buildmonetdb*, *buildpostgresql* and *translatesparql*
 
 
 ***
