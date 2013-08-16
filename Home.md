@@ -15,7 +15,7 @@ HOW TO:
 
 2. [Use](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Using)
 
-+. [Tools: buildmonetdb, buildpostgresql and translatesparql](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Tools)
+3. [**Tools**: buildmonetdb, buildpostgresql and translatesparql](https://github.com/gh-rdf3x/gh-rdf3x/wiki/Tools)
 
 RDF-3X was created by: Thomas Neumann. Web site: http://www.mpi-inf.mpg.de/~neumann/rdf3x (c) 2008
 
