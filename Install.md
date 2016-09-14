@@ -13,7 +13,7 @@
 ### Installation
 
 1. Clone this repository in any directory.<br>
-  `$ git clone git@github.com:gh-rdf3x/gh-rdf3x.git`
+  `$ git clone  https://github.com/gh-rdf3x/gh-rdf3x.git`
 
 2. Go to the directory `gh-rdf3x` created.<br>
   `$ cd gh-rdf3x`
